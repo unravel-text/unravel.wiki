@@ -1,5 +1,6 @@
 # Unravel Wiki
 
-Ideas
+Description of [steps](steps).
 
-For [Source, Parser, Interpreter, and Analyser](step-ideas)
+Ideas for [Source, Parser, Interpreter, and Analyser](step-ideas).
+
