@@ -32,27 +32,4 @@ Summarise or evaluate one or more documents to obtain a summary, statistics, tre
 
 Each step takes the same object as input and output. 
 
-```python
-{
-    'language': 'en',
-    'country': 'au',
-    'region': 'qld',
-    'date_collected': '20181101T060000Z',
-    'source_value': '/data/...',
-    'source_type': 'file',
-    'category': 'law',
-    'creator': 'Queensland Parliament',
-    'scope': 'Queensland Residents',
-    'title': 'A Law (2018)',
-    'description': 'Description...',
-    'steps': {
-        'source': ['source-pdf-file'],
-        'parser': ['parser-qld-laws'],
-        'interpreter': ['interpreter-qld-laws-definitions', 'interpreter-urls', '...'],
-    },
-    'content_raw': 'content...',
-    'content_structured': None,
-    'interpretations': {},
-}
-
-```
+See the [Document](document) page for details.
